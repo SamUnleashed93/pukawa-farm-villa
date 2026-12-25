@@ -1,0 +1,4 @@
+Preview: open index.html then click Events.
+IMPORTANT: the enquiry form is a preview until you create a Formspree form and replace REPLACE_WITH_YOUR_FORM_ID in events.html. This sends email notifications, NOT calendar appointments. Calendar automation still needs configuration after an email/calendar account is selected.
+Please verify event offering, venue capacity, permissions to use event photos and privacy notice before launch.
+Upload all files and images/ folder to your repository when approved.

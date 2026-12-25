@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-NZ">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Weddings & Events | Pukawa Farm Villa, Omori</title>
+    <meta name="description"
+        content="Enquire about weddings and private events at Pukawa Farm Villa in Omori, near Lake Taupō. Share your plans and proposed dates with our team.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="top"><a class="brand" href="index.html" aria-label="Pukawa Farm Villa home"><img class="brand-logo"
+                src="images/classic-logo.png" alt=""><span>PUKAWA<br>FARM VILLA</span></a>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#villa">The Villa</a><a
+                href="index.html#explore">Explore</a><a href="events.html" aria-current="page">Events</a><a
+                class="nav-book" href="https://www.airbnb.co.nz/rooms/1017102281630270253" target="_blank"
+                rel="noopener noreferrer">Book Accommodation ↗</a></nav>
+    </header>
+    <main>
+        <section class="events-hero">
+            <p class="eyebrow">CELEBRATE AT PUKAWA</p>
+            <h1>Gather somewhere special.</h1>
+            <p class="events-intro">From intimate weddings to meaningful celebrations, the villa's garden setting makes
+                a memorable backdrop. Tell us what you have in mind.</p>
+        </section>
+        <section class="events-gallery" aria-label="Event photographs"><img src="images/event-day.webp"
+                alt="Marquee set among the villa's garden trees" loading="lazy"><img src="images/event-evening.webp"
+                alt="Illuminated marquee during an evening celebration" loading="lazy"></section>
+        <section class="form-section" id="enquire">
+            <div class="form-wrap">
+                <p class="eyebrow">START A CONVERSATION</p>
+                <h2>Event enquiries</h2>
+                <p>Share a few details and we'll get back to you about possibilities and availability. Sending an
+                    enquiry does not confirm a booking.</p>
+                <form id="event-form" action="https://formspree.io/f/xvkrdroz" method="POST"><input
+                        type="hidden" name="subject" value="Pukawa Farm Villa event enquiry"><label for="name">Your name
+                        *<input id="name" name="name" required minlength="2" maxlength="100"
+                            autocomplete="name"></label><label for="phone">Phone number *<input id="phone" name="phone"
+                            type="tel" required minlength="7" maxlength="30" autocomplete="tel"></label><label
+                        for="email">Email address *<input id="email" name="email" type="email" required
+                            autocomplete="email"></label><label for="date">Proposed event date or date range *<input
+                            id="date" name="event_dates" type="text" required minlength="4" maxlength="150"
+                            placeholder="e.g. 14 March 2027 or flexible in autumn"></label><label for="details">Tell us
+                        about your event *<textarea id="details" name="event_details" required minlength="20"
+                            maxlength="4000"
+                            placeholder="Type of event, approximate number of guests, timings, and anything else you'd like us to know"></textarea></label><label
+                        class="hidden" aria-hidden="true">Leave this blank<input type="text" name="_gotcha"
+                            tabindex="-1" autocomplete="off"></label><button class="button dark" type="submit">Send
+                        enquiry →</button>
+                    <p class="form-note">Your details will only be used to respond to this enquiry. Please don't include
+                        sensitive personal information.</p>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer><span>© <span id="year"></span> Pukawa Farm Villa · Omori, New Zealand</span><a href="index.html">Return
+            home ↑</a></footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
